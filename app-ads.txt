@@ -1,7 +1,7 @@
 #Admob
 google.com, pub-4851988408280050, DIRECT, f08c47fec0942fa0
 #Meta
-facebook.com, 825372703542227, DIRECT, c3e20eee3f780d68
+facebook.com,674935621241336, RESELLER, c3e20eee3f780d68
 #Unity
 ignitemediatech.com, pub_11115, RESELLER
 verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
